@@ -19,6 +19,10 @@
   <i>I build the parts users never see: APIs, data models, event flows, and the pipelines that ship them.</i>
 </p>
 
+<p align="center">
+  <sub>📌 <b>Now:</b> R&amp;D Project Evaluator at <b>Zaim Teknopark</b> · Volunteer Web &amp; Data Developer at <b>QTürkiye</b></sub>
+</p>
+
 ---
 
 ### ⚡ Featured work
