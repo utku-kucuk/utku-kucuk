@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,55:5b3df5,100:0f766e&height=190&section=header&text=Utku%20K%C3%BC%C3%A7%C3%BCk&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Backend%20Engineer%20%C2%B7%20Istanbul&descSize=18&descAlignY=58&animation=fadeIn" alt="Utku Küçük — Backend Engineer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,55:5b3df5,100:0f766e&height=190&section=header&text=Utku%20K%C3%BC%C3%A7%C3%BCk&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Istanbul&descSize=18&descAlignY=58&animation=fadeIn" alt="Utku Küçük — Software Engineer" width="100%" />
 </p>
 
 <p align="center">
